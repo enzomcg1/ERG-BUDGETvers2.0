@@ -1,4 +1,4 @@
-// Infoprov Color Palette - Soft Green Theme
+// ERG BUDGET Color Palette - Red & Neutral Theme
 export const colors = {
   // Primary Colors - Red
   primary: {
@@ -72,20 +72,20 @@ export const colors = {
   },
 };
 
-// Gradient configurations - Soft green theme
+// Gradient configurations - Red theme
 export const gradients = {
-  primary: 'linear-gradient(135deg, #e8f5e8 0%, #d1e9d1 100%)',
-  secondary: 'linear-gradient(135deg, #d1e9d1 0%, #a8d5a8 100%)',
-  success: 'linear-gradient(135deg, #3d9d3d 0%, #5bb85b 100%)',
-  header: 'linear-gradient(135deg, #e8f5e8 0%, #d1e9d1 100%)',
+  primary: 'linear-gradient(135deg, #ffbdbd 0%, #ef3b3b 100%)',
+  secondary: 'linear-gradient(135deg, #f1f5f9 0%, #ffbdbd 100%)',
+  success: 'linear-gradient(135deg, #f86a6a 0%, #e12d39 100%)',
+  header: 'linear-gradient(135deg, #ffbdbd 0%, #ef3b3b 100%)',
 };
 
-// Shadow configurations - Soft green theme
+// Shadow configurations - Red theme
 export const shadows = {
   sm: '0 1px 2px 0 rgba(0, 0, 0, 0.05)',
   md: '0 4px 6px -1px rgba(0, 0, 0, 0.1)',
   lg: '0 10px 15px -3px rgba(0, 0, 0, 0.1)',
   xl: '0 20px 25px -5px rgba(0, 0, 0, 0.1)',
-  primary: '0 4px 6px rgba(90, 159, 90, 0.15)',
-  secondary: '0 4px 6px rgba(123, 163, 123, 0.15)',
-}; 
+  primary: '0 4px 6px rgba(239, 59, 59, 0.15)',
+  secondary: '0 4px 6px rgba(248, 106, 106, 0.15)',
+};

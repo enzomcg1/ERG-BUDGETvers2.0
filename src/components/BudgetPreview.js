@@ -1,4 +1,5 @@
 import React from 'react';
+import { Helmet } from 'react-helmet';
 import { formatCurrency } from '../utils/pdfGenerator';
 import Logo from './Logo';
 import './BudgetPreview.css';
@@ -9,15 +10,23 @@ const BudgetPreview = ({ budgetData, isForPDF = false, currency = 'EUR' }) => {
   const { cliente, numero, items, condiciones, subtotal, iva, descuento, total, aplicarIVA, ivaPorcentaje, aplicarDescuento, porcentajeDescuento } = budgetData;
 
   return (
-    <div className={`budget-preview ${isForPDF ? 'pdf-version' : ''}`}>
-      {!isForPDF && (
-        <div className="preview-header">
-          <h2>Vista Previa del Presupuesto</h2>
-          <p>Esta es una vista previa de cómo se verá el PDF generado</p>
-        </div>
-      )}
-
-      <div className="preview-content">
+    <>
+      <Helmet>
+        <title>ERG BUDGET</title>
+        <link rel="icon" type="image/png" href="/logo/logo-erg.png" sizes="32x32" />
+        <link rel="icon" type="image/png" href="/logo/logo-erg.png" sizes="16x16" />
+        <link rel="shortcut icon" href="/logo/logo-erg.png" />
+        <link rel="apple-touch-icon" href="/logo/logo-erg.png" />
+        <meta name="theme-color" content="#B71C1C" />
+      </Helmet>
+      <div className={`budget-preview ${isForPDF ? 'pdf-version' : ''}`}>
+        {!isForPDF && (
+          <div className="preview-header">
+            <h2>Vista Previa del Presupuesto</h2>
+            <p>Esta es una vista previa de cómo se verá el PDF generado</p>
+          </div>
+        )}
+        <div className="preview-content">
         {/* Encabezado - Membrete */}
         <div className="preview-title">
           <div className="letterhead">
@@ -26,8 +35,8 @@ const BudgetPreview = ({ budgetData, isForPDF = false, currency = 'EUR' }) => {
                 <Logo size="xlarge" />
               </div>
               <div className="company-details">
-                    <h2>ERG FREELANCE</h2>
-                <p className="tagline">Information Providers</p>
+                <h2>ERG BUDGET</h2>
+                <p className="tagline">Freelance services</p>
               </div>
             </div>
             <div className="letterhead-right">
@@ -35,7 +44,7 @@ const BudgetPreview = ({ budgetData, isForPDF = false, currency = 'EUR' }) => {
                 <h1>PRESUPUESTO</h1>
               </div>
               <div className="contact-info">
-                <p><strong>Teléfono:</strong> +595 994 154 178</p>
+                <p><strong>Teléfono:</strong> +595 994 351389</p>
                     <p><strong>Email:</strong> enzogregor2018@gmail.com</p>
               </div>
             </div>
@@ -135,10 +144,11 @@ const BudgetPreview = ({ budgetData, isForPDF = false, currency = 'EUR' }) => {
           <p>Este presupuesto es válido por 30 días desde la fecha de emisión.</p>
           <p>Para cualquier consulta, no dude en contactarnos.</p>
               <p style={{ fontWeight: 'bold' }}>Tel: +595 994 351389 | Email: enzogregor2018@gmail.com</p>
-              <p style={{ fontSize: '12px', marginTop: '10px' }}>&copy; ERG FREELANCE</p>
+              <p style={{ fontSize: '12px', marginTop: '10px' }}>&copy; ERG BUDGET</p>
         </div>
       </div>
     </div>
+    </>
   );
 };
 

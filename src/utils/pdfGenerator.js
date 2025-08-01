@@ -127,7 +127,7 @@ const createPDFElement = (budgetData) => {
     </div>
 
     <div style="margin-bottom: 20px;">
-      <h3 style="color: #3d723d; border-bottom: 2px solid #5a9f5a; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+      <h3 style="color: #cf1124; border-bottom: 2px solid #ef3b3b; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
         INFORMACIÓN DEL PRESUPUESTO
       </h3>
       <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
@@ -138,7 +138,7 @@ const createPDFElement = (budgetData) => {
     </div>
 
     <div style="margin-bottom: 20px;">
-      <h3 style="color: #3d723d; border-bottom: 2px solid #5a9f5a; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+      <h3 style="color: #cf1124; border-bottom: 2px solid #ef3b3b; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
         DETALLE DE TRABAJOS
       </h3>
       <table style="width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 11px;">
@@ -166,7 +166,7 @@ const createPDFElement = (budgetData) => {
     </div>
 
     <div style="margin-bottom: 20px;">
-      <h3 style="color: #3d723d; border-bottom: 2px solid #5a9f5a; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+      <h3 style="color: #cf1124; border-bottom: 2px solid #ef3b3b; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
         TOTALES
       </h3>
       <div style="text-align: right; font-size: 14px;">
@@ -181,7 +181,7 @@ const createPDFElement = (budgetData) => {
 
     ${condiciones ? `
       <div style="margin-bottom: 20px;">
-        <h3 style="color: #3d723d; border-bottom: 2px solid #5a9f5a; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+        <h3 style="color: #cf1124; border-bottom: 2px solid #ef3b3b; padding-bottom: 5px; margin: 0 0 12px 0; font-size: 16px; font-weight: bold; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
           CONDICIONES
         </h3>
         <div style="background: #fff5f5; padding: 15px; border-left: 4px solid #ef3b3b; border-radius: 5px;">
