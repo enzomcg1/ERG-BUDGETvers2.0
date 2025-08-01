@@ -1,0 +1,457 @@
+.budget-preview {
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.budget-preview.pdf-version {
+  max-width: 210mm;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: white;
+}
+
+.preview-header {
+  background: #f8f9fa;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.preview-header h2 {
+  margin: 0 0 10px 0;
+  color: #2c3e50;
+  font-size: 1.5rem;
+}
+
+.preview-header p {
+  margin: 0;
+  color: #6c757d;
+  font-size: 0.9rem;
+}
+
+.preview-content {
+  padding: 40px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.preview-title {
+  margin-bottom: 40px;
+  border-bottom: 3px solid #ef3b3b;
+  padding-bottom: 20px;
+}
+
+.letterhead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.letterhead-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.logo-section {
+  margin-bottom: 15px;
+}
+
+.company-details h2 {
+  margin: 0 0 5px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #8a041a;
+}
+
+.company-details .tagline {
+  margin: 3px 0;
+  font-size: 0.9rem;
+  color: #666;
+  font-style: italic;
+}
+
+.company-details .ruc {
+  margin: 3px 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.letterhead-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.document-title h1 {
+  margin: 0 0 15px 0;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #8a041a;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.contact-info {
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.4;
+}
+
+.contact-info p {
+  margin: 2px 0;
+}
+
+.preview-section {
+  margin-bottom: 30px;
+}
+
+.preview-section h3 {
+  margin: 0 0 15px 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #8a041a;
+  text-transform: uppercase;
+  border-bottom: 2px solid #ef3b3b;
+  padding-bottom: 5px;
+  position: relative;
+}
+
+.preview-section h3::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: #e12d39;
+}
+
+.client-info p,
+.budget-info p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.client-info strong,
+.budget-info strong {
+  font-weight: bold;
+  color: #8a041a;
+  min-width: 120px;
+  display: inline-block;
+}
+
+.items-table {
+  margin-top: 15px;
+}
+
+.items-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.items-table th {
+  background: linear-gradient(135deg, #cf1124 0%, #ef3b3b 100%);
+  color: white;
+  padding: 12px 8px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 2px solid #e1e5e9;
+}
+
+.items-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.items-table tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.items-table tr:hover {
+  background: #e9ecef;
+}
+
+.totals {
+  margin-top: 15px;
+  border-top: 2px solid #e1e5e9;
+  padding-top: 15px;
+}
+
+.totals .total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 1rem;
+}
+
+.totals .total-row:not(:last-child) {
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.totals .total-final {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #8a041a;
+  border-bottom: none !important;
+  border-top: 2px solid #ef3b3b;
+  margin-top: 10px;
+  padding-top: 15px;
+}
+
+.totals .discount-row {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.conditions {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe3e3 100%);
+  padding: 15px;
+  border-radius: 5px;
+  border-left: 4px solid #ef3b3b;
+}
+
+.conditions p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.preview-footer {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #e1e5e9;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.preview-footer p {
+  margin: 5px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .budget-preview {
+    margin: 10px;
+    border-radius: 6px;
+  }
+  
+  .preview-content {
+    padding: 20px;
+  }
+  
+  .preview-title {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+  }
+  
+  .letterhead {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  
+  .letterhead-left {
+    align-items: center;
+  }
+  
+  .letterhead-right {
+    align-items: center;
+    text-align: center;
+  }
+  
+  .document-title h1 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+  }
+  
+  .logo-section {
+    margin-bottom: 15px;
+  }
+  
+  .preview-section {
+    margin-bottom: 20px;
+  }
+  
+  .preview-section h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+  
+  .company-details h2 {
+    font-size: 1.3rem;
+  }
+  
+  .contact-info {
+    font-size: 0.8rem;
+  }
+  
+  .items-table {
+    font-size: 0.8rem;
+    overflow-x: auto;
+  }
+  
+  .items-table table {
+    min-width: 600px;
+  }
+  
+  .items-table th,
+  .items-table td {
+    padding: 8px 4px;
+    font-size: 0.75rem;
+  }
+  
+  .client-info,
+  .budget-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  
+  .client-info strong,
+  .budget-info strong {
+    min-width: auto;
+    display: inline-block;
+    margin-right: 8px;
+  }
+  
+  .totals .total-row {
+    font-size: 0.9rem;
+    padding: 6px 0;
+  }
+  
+  .totals .total-final {
+    font-size: 1.1rem;
+  }
+  
+  .conditions {
+    padding: 12px;
+  }
+  
+  .conditions p {
+    font-size: 0.85rem;
+  }
+  
+  .preview-footer {
+    margin-top: 25px;
+    padding-top: 15px;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .budget-preview {
+    margin: 5px;
+  }
+  
+  .preview-content {
+    padding: 15px;
+  }
+  
+  .document-title h1 {
+    font-size: 1.4rem;
+  }
+  
+  .company-details h2 {
+    font-size: 1.2rem;
+  }
+  
+  .contact-info {
+    font-size: 0.75rem;
+  }
+  
+  .preview-section h3 {
+    font-size: 1rem;
+  }
+  
+  .items-table {
+    font-size: 0.7rem;
+  }
+  
+  .items-table th,
+  .items-table td {
+    padding: 6px 2px;
+    font-size: 0.7rem;
+  }
+  
+  .client-info p,
+  .budget-info p {
+    font-size: 0.85rem;
+    margin: 4px 0;
+  }
+  
+  .totals .total-row {
+    font-size: 0.85rem;
+  }
+  
+  .totals .total-final {
+    font-size: 1rem;
+  }
+  
+  .conditions p {
+    font-size: 0.8rem;
+  }
+  
+  .preview-footer {
+    font-size: 0.75rem;
+  }
+}
+
+/* Optimización para pantallas muy pequeñas */
+@media (max-width: 360px) {
+  .preview-content {
+    padding: 12px;
+  }
+  
+  .document-title h1 {
+    font-size: 1.2rem;
+  }
+  
+  .company-details h2 {
+    font-size: 1.1rem;
+  }
+  
+  .contact-info {
+    font-size: 0.7rem;
+  }
+  
+  .preview-section h3 {
+    font-size: 0.9rem;
+  }
+  
+  .items-table th,
+  .items-table td {
+    padding: 4px 1px;
+    font-size: 0.65rem;
+  }
+  
+  .totals .total-row {
+    font-size: 0.8rem;
+  }
+  
+  .totals .total-final {
+    font-size: 0.9rem;
+  }
+}
+
+/* Mejoras para tablets */
+@media (min-width: 481px) and (max-width: 768px) {
+  .client-info,
+  .budget-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+} 
